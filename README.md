@@ -4,7 +4,7 @@
 
 I'm a software engineer in Lagos, Nigeria, working at **Nowtech Industries** with **Java (Spring Boot), NestJS, and Flutter**, and I'm also interested in **FinTech** and secure, reliable money movement.
 
-- 💼 Software Engineer at **Nowtechsss Industries**
+- 💼 Software Engineer at **Nowtechss Industries**
 - 🏗️ Founder & CTO of **CostIt**, a construction materials marketplace for the Nigerian market
 - 💳 Exploring FinTech: payment infrastructure, transaction processing, and secure authentication
 - 📚 Building a technical course on practical software engineering
