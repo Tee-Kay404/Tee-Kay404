@@ -1,4 +1,4 @@
-ygg# 👋 Hey, I'm Tee_Kay | Software Engineer
+yg# 👋 Hey, I'm Tee_Kay | Software Engineer
 
 ### 🚀 Software Engineer | Backend Systems | Mobile Development
 
